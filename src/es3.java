@@ -4,7 +4,7 @@ public class es3 {
         System.out.println(pariDispari(7));
         System.out.println(perimetroTriangolo(5.5,6.9,7.2));
     }
-    public static Double perimetroRettangolo(Double n1, Double n2){
+    public static double perimetroRettangolo(double n1, double n2){
         int due = 2;
         return due*(n1+n2);
 
@@ -13,13 +13,13 @@ public class es3 {
         return n1%2;
 
     }
-    public static Double perimetroTriangolo (Double n1, Double n2, Double n3){
-        Double semiP =  (n1+n2+n3)/2;
-        Double differenza1 = semiP-n1;
-        Double differenza2 = semiP-n2;
-        Double differenza3 = semiP-n3;
-        Double moltiplica = semiP*differenza1*differenza2*differenza3;
-        Double radice = Math.sqrt(moltiplica);
+    public static Double perimetroTriangolo (double n1, double n2, double n3){
+        double semiP =  (n1+n2+n3)/2;
+        double differenza1 = semiP-n1;
+        double differenza2 = semiP-n2;
+        double differenza3 = semiP-n3;
+        double moltiplica = semiP*differenza1*differenza2*differenza3;
+        double radice = Math.sqrt(moltiplica);
         return radice;
     }
 }
